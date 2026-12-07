@@ -24,7 +24,7 @@ WORKDIR /var/jars
 # fetch JARs required for running the Camel routes
 RUN mvn validate dependency:copy-dependencies
 
-FROM eclipse-temurin:25.0.4_7-jdk-alpine AS final
+FROM eclipse-temurin:25-jdk-alpine AS final
 ARG ACTIVEMQ_VERSION
 
 ENV ACTIVEMQ_HOME=/opt/apache-activemq-${ACTIVEMQ_VERSION}
